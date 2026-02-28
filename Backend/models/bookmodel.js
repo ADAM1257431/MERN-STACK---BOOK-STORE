@@ -11,7 +11,8 @@ const bookSchema = new Schema({
         required: true
     },
     publishYear: {
-        type: Number
+        type: Number,
+        required:true 
     }
 }, { timestamps: true })
 
